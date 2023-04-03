@@ -35,7 +35,7 @@ Based on our Virtual Reality Sickness Questionnaire (VRSQ) results, participants
 We analyzed the data and our interviews with our users, and formulated that the dissonance between an educative chemistry simulation combined with a zombie game resulted in an overall increase in engagement and immersion with our users. This was mostly credited to the zombie game aspect. Most of our users were generally disengaged in a purely simulative environment. Giving them a "game-like" sense of purpose heightened their energy levels and motivations to enjoy the overall experience.
 
 ### Conclusions
-As motion sickness has been reported as a common issue with VR gaming, we had plans to give players the option to adjust the movement speed to better suit their adaption to perceiving motion in VR.
+As motion sickness has been reported as a common issue with VR gaming, we had plans to give players the option to adjust the movement speed to better suit their adaption to perceiving motion in VR. This was additionally noted from our own internal playtesting that slower movement resulted in lesser motion sickness overall.
 
 We also had plans to add more clear UI feedback, and variety to our game in terms of enemies, weapons, and environments to offer unique gameplay experiences and increase their overall ability to enter a state of flow.
 
