@@ -30,7 +30,7 @@ A:
 ***
 
 ### Analysis
-According to the VRSQ results, the average score obtained by the participants is 29.33. This value suggests that the participants experienced a moderate level of simulator sickness. Therefore, the average score of 29.33 indicates that the participants may have experienced some level of discomfort or symptoms while using the VR simulation, but the symptoms were not severe enough to cause significant distress or interrupt their ability to complete the simulation.
+Based on our Virtual Reality Sickness Questionnaire (VRSQ) results, participants had an average score of 29.33. This score indicates a moderate level of simulator sickness among participants. It suggests that some discomfort or symptoms may have been experienced by participants while playing our ZombieChemChem VR game. However, these symptoms were not severe enough to cause significant distress or interrupt their ability to complete the simulation.
 
 We analyzed the data and our interviews with our users, and formulated that the dissonance between an educative chemistry simulation combined with a zombie game resulted in an overall increase in engagement and immersion with our users. This was mostly credited to the zombie game aspect. Most of our users were generally disengaged in a purely simulative environment. Giving them a "game-like" sense of purpose heightened their energy levels and motivations to enjoy the overall experience.
 
