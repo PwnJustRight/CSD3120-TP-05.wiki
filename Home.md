@@ -1,4 +1,6 @@
-## Data collection
+# Summary of user experiences
+
+## Data Collection
 Our team engaged the users in an interview with a fixed set of questions. Afterwards, they were also asked to fill up a questionnaire based on the Virtual Reality Sickness Questionnaire (VRSQ). [Link to the reports](https://github.com/PwnJustRight/CSD3120-TP-05/tree/main/Report)
 
 Some of the questions we posed included:
