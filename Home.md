@@ -9,7 +9,7 @@ Q:
 >"Were the goals of the simulation clear to you?"
 
 A:
->"Make a bunch of atoms and molecules and shoot zombies"
+>"I think so. Make a bunch of atoms and molecules and shoot zombies (?)"
 
 ***
 
