@@ -1,4 +1,7 @@
-# User Analysis
+# User Analysis/ Data Collection
+
+For data collection, we have chosen to use a combination of interviews and Virtual Reality Sickness Questionnaires (VRSQ) to consolidate our findings.
+Interviews are done immediately post user test, followed by then presenting the tester with the link in google docs to fill out the VRSQ.
 
 According to the Virtual Reality Sickness Questionnaire (VRSQ) results, the average score obtained by the participants is 29.33. This value suggests that the participants experienced a moderate level of simulator sickness. Therefore, the average score of 29.33 indicates that the participants may have experienced some level of discomfort or symptoms while using the VR simulation, but the symptoms were not severe enough to cause significant distress or interrupt their ability to complete the simulation.
 
